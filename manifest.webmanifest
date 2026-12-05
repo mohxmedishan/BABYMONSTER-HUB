@@ -1,0 +1,15 @@
+{
+  "name": "Monstiez Hub",
+  "short_name": "Monstiez Hub",
+  "description": "A personal BABYMONSTER fan library.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#13101A",
+  "theme_color": "#13101A",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
+
